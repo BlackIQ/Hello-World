@@ -1,0 +1,7 @@
+module hello
+
+fn greet (str) -> str =
+  (str_concat "Hello " $0)
+
+test run eff (io.out) =
+  (emit (@greet "world!"))
