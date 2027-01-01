@@ -42,6 +42,7 @@
 | [🌐 PureScript](/PureScript) |✅ Done! | [ℹ️ Add one!](/PureScript/books.md) | [ℹ️ Add one!](/PureScript/courses.md) | [ℹ️ Add one!](/PureScript/resources.md) | 
 | [🌐 Pony](/Pony) |✅ Done! | [ℹ️ Add one!](/Pony/books.md) | [ℹ️ Add one!](/Pony/courses.md) | [ℹ️ Add one!](/Pony/resources.md) | 
 | [🌐 Piet](/Piet) |✅ Done! | [ℹ️ Add one!](/Piet/books.md) | [ℹ️ Add one!](/Piet/courses.md) | [ℹ️ Add one!](/Piet/resources.md) | 
+| [🌐 Pawn](/Pawn) |✅ Done! | [ℹ️ Add one!](/Pawn/books.md) | [ℹ️ Add one!](/Pawn/courses.md) | [ℹ️ Add one!](/Pawn/resources.md) | 
 | [🌐 Pashmak](/Pashmak) |✅ Done! | [ℹ️ Add one!](/Pashmak/books.md) | [ℹ️ Add one!](/Pashmak/courses.md) | [ℹ️ Add one!](/Pashmak/resources.md) | 
 | [🌐 Odin-lang](/Odin-lang) |✅ Done! | [ℹ️ Add one!](/Odin-lang/books.md) | [ℹ️ Add one!](/Odin-lang/courses.md) | [ℹ️ Add one!](/Odin-lang/resources.md) | 
 | [🌐 Not-English](/Not-English) |✅ Done! | [ℹ️ Add one!](/Not-English/books.md) | [ℹ️ Add one!](/Not-English/courses.md) | [ℹ️ Add one!](/Not-English/resources.md) | 
@@ -81,6 +82,7 @@
 | [🌐 Basic](/Basic) |✅ Done! | [ℹ️ Add one!](/Basic/books.md) | [ℹ️ Add one!](/Basic/courses.md) | [ℹ️ Add one!](/Basic/resources.md) | 
 | [🌐 Bash](/Bash) |✅ Done! | [ℹ️ Add one!](/Bash/books.md) | [ℹ️ Add one!](/Bash/courses.md) | [ℹ️ Add one!](/Bash/resources.md) | 
 | [🌐 Ballerina](/Ballerina) |✅ Done! | [ℹ️ Add one!](/Ballerina/books.md) | [ℹ️ Add one!](/Ballerina/courses.md) | [ℹ️ Add one!](/Ballerina/resources.md) | 
+| [🌐 Baifai](/Baifai) |✅ Done! | [ℹ️ Add one!](/Baifai/books.md) | [ℹ️ Add one!](/Baifai/courses.md) | [ℹ️ Add one!](/Baifai/resources.md) | 
 | [🌐 BCPL](/BCPL) |✅ Done! | [ℹ️ Add one!](/BCPL/books.md) | [ℹ️ Add one!](/BCPL/courses.md) | [ℹ️ Add one!](/BCPL/resources.md) | 
 | [🌐 B](/B) |✅ Done! | [ℹ️ Add one!](/B/books.md) | [ℹ️ Add one!](/B/courses.md) | [ℹ️ Add one!](/B/resources.md) | 
 | [🌐 Awk](/Awk) |✅ Done! | [ℹ️ Add one!](/Awk/books.md) | [ℹ️ Add one!](/Awk/courses.md) | [ℹ️ Add one!](/Awk/resources.md) | 
@@ -97,6 +99,7 @@
 | [🌐 Z-Shell](/Z-Shell) |[ℹ️ Edit it!](/Z-Shell/README.md) | [ℹ️ Add one!](/Z-Shell/books.md) | [ℹ️ Add one!](/Z-Shell/courses.md) | [ℹ️ Add one!](/Z-Shell/resources.md) | 
 | [🌐 Z#](/Z#) |[ℹ️ Edit it!](/Z#/README.md) | [ℹ️ Add one!](/Z#/books.md) | [ℹ️ Add one!](/Z#/courses.md) | [ℹ️ Add one!](/Z#/resources.md) | 
 | [🌐 YAML](/YAML) |[ℹ️ Edit it!](/YAML/README.md) | [ℹ️ Add one!](/YAML/books.md) | [ℹ️ Add one!](/YAML/courses.md) | [ℹ️ Add one!](/YAML/resources.md) | 
+| [🌐 XLisp](/XLisp) |[ℹ️ Edit it!](/XLisp/README.md) | [ℹ️ Add one!](/XLisp/books.md) | [ℹ️ Add one!](/XLisp/courses.md) | [ℹ️ Add one!](/XLisp/resources.md) | 
 | [🌐 Vim-Script](/Vim-Script) |[ℹ️ Edit it!](/Vim-Script/README.md) | [ℹ️ Add one!](/Vim-Script/books.md) | [ℹ️ Add one!](/Vim-Script/courses.md) | [ℹ️ Add one!](/Vim-Script/resources.md) | 
 | [🌐 Typescript](/Typescript) |[ℹ️ Edit it!](/Typescript/README.md) | [ℹ️ Add one!](/Typescript/books.md) | [ℹ️ Add one!](/Typescript/courses.md) | [ℹ️ Add one!](/Typescript/resources.md) | 
 | [🌐 Tcl](/Tcl) |[ℹ️ Edit it!](/Tcl/README.md) | [ℹ️ Add one!](/Tcl/books.md) | [ℹ️ Add one!](/Tcl/courses.md) | [ℹ️ Add one!](/Tcl/resources.md) | 

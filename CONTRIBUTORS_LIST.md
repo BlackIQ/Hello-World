@@ -36,6 +36,7 @@
 | [Brian Gor](https://github.com/briangor)|1|
 | [Taha Farahani](https://github.com/tahacodes)|1|
 | [Sullivan(Epic-R-R)](https://github.com/Epic-R-R)|1|
+| [Tom Maciejewski](https://github.com/tommac)|1|
 | [Saeed Nejati](https://github.com/saeednj)|1|
 | [Mohammad Ebrahime](https://github.com/moheb2000)|1|
 | [Rishi Chitnis](https://github.com/thegreatsourcerer)|1|
@@ -61,6 +62,7 @@
 | [Mohammad Masoudi](https://github.com/mmasoudih)|1|
 | [Sato](https://github.com/satocoder)|1|
 | [Amirmohammad Ghazi](https://github.com/amirghazi87)|1|
+| [Ata Revals](https://github.com/atarevals)|1|
 | [Hassan Mohammadi](https://github.com/HSNHK)|1|
 | [Sajjad Chehrazi](https://github.com/SAJAD-net)|1|
 | [Reza Bojnordi](https://github.com/rezabojnordi)|1|
